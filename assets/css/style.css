@@ -150,3 +150,15 @@ footer {
   footer { font-size: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Дополнительная типографика и архивные подписи */
+.hero h1 span { display: inline-block; margin-top: 5px; }
+.archive-note {
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.stat-panel, .stat-label, .stat-note { display: none; }
