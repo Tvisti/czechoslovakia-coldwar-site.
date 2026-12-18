@@ -94,3 +94,74 @@ footer { min-height: 65px; display: flex; justify-content: space-between; align-
   footer { font-size: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; scroll-behavior: auto !important; } }
+
+/* Цвета государственного флага Чехословакии */
+:root {
+  --bg: #101923;
+  --panel: #172536;
+  --panel-soft: #20354b;
+  --line: rgba(210,225,242,.13);
+  --text: #f3f6fa;
+  --muted: #aab8c8;
+  --red: #d7141a;
+  --red-light: #ef454b;
+  --blue: #11457e;
+}
+.flag-mark {
+  width: 42px;
+  height: 28px;
+  flex: 0 0 auto;
+  background: linear-gradient(to bottom, #fff 0 50%, #d7141a 50% 100%);
+  box-shadow: 0 0 0 1px #ffffff55;
+}
+.flag-mark::after {
+  width: 52%;
+  background: #11457e;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.hero {
+  background:
+    radial-gradient(ellipse at 78% 20%, #11457e88 0, transparent 38%),
+    radial-gradient(ellipse at 88% 85%, #d7141a35 0, transparent 34%),
+    linear-gradient(115deg, #182b40 0%, #142235 52%, #1b2938 100%);
+}
+.hero::after {
+  background: linear-gradient(90deg, #101923d9 0%, #10192370 58%, transparent 100%);
+}
+.hero-content {
+  width: 100%;
+  text-align: center;
+}
+.hero-content .eyebrow,
+.hero-content .hero-copy {
+  text-align: center;
+}
+.hero-coordinate {
+  width: fit-content;
+  margin: 18px auto 0;
+  text-align: center;
+  color: #e1e9f2;
+}
+.hero-coordinate span { color: #ef454b; }
+.eyebrow { color: #8eb7e2; }
+.status-dot {
+  background: #d7141a;
+  box-shadow: 0 0 12px #d7141a;
+}
+h1 span { color: #ef454b; }
+.primary-link {
+  background: linear-gradient(110deg, #11457e, #1d5b98);
+  border: 1px solid #ffffff24;
+  box-shadow: 0 8px 25px #11457e55;
+}
+.primary-link:hover { background: linear-gradient(110deg, #d7141a, #b90f18); }
+.empty-icon {
+  background: #11457e30;
+  color: #a8c9ec;
+}
+.stat-panel { background: linear-gradient(135deg, #20354b, #172536); }
+.discord-panel { background: linear-gradient(120deg, #1c3652, #172536); }
+@media (max-width: 650px) {
+  .hero-content { padding: 48px 18px; }
+  .hero-coordinate { font-size: 8px; }
+}
